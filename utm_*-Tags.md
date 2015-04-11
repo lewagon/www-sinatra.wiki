@@ -3,7 +3,8 @@ Avant chaque partage d'un lien vers Le Wagon On Demand, toujours **tagger** ce l
 ## Exemple
 
 ```
-https://ondemand.lewagon.org/lexpress?utm_medium=link&utm_source=lexpress&utm_campaign=Lancement
+https://ondemand.lewagon.org/lexpress?
+  utm_medium=link&utm_source=lexpress&utm_campaign=lancement_produit
 ```
 
 ## Outil
