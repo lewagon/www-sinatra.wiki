@@ -20,7 +20,7 @@ Convention de nommage: tout en minuscule, pas d'accents, pas d'espace, pas d'esp
 - `utm_medium`:
   - `social`
   - `email`
-  - `link`
+  - `referral` (when another website links to you, for free)
   - `cpc`
   - `banner`
 - `utm_source`:
