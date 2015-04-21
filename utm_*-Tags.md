@@ -23,6 +23,7 @@ Convention de nommage: tout en minuscule, pas d'accents, pas d'espace, pas d'esp
   - `referral` (when another website links to you, for free)
   - `cpc`
   - `banner`
+  - `video`
 - `utm_source`:
   - `facebook`
   - `twitter`
@@ -30,6 +31,7 @@ Convention de nommage: tout en minuscule, pas d'accents, pas d'espace, pas d'esp
   - `newsletter`
   - `meetup`
   - `youtube`
+  - `network`
   - `lexpress`, `girls_in_tech`, etc...
 - `utm_campaign`:
 - `utm_content` (Facultatif):
